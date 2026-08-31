@@ -76,7 +76,7 @@ bingefinder/
 ## ▶️ How to Run the Project
 
 1. Clone the repository:
-   git clone https://github.com/Prashantofficial627/BingeFinder.git
+   git clone https://github.com/Madhav2706/Project_BingeFinder
 
 2. Open the project folder
 
@@ -96,7 +96,7 @@ bingefinder/
 
 ## 👤 Author
 
-Prashant
+Madhav
 
 ---
 
